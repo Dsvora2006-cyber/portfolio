@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="aiBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="60%" stop-color="#1e1b4b" />
+      <stop offset="100%" stop-color="#090d16" />
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+
+  <!-- Frame Background -->
+  <rect width="600" height="360" rx="16" fill="url(#aiBg)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Browser / App Header -->
+  <rect width="600" height="42" rx="16" fill="#1e293b"/>
+  <rect y="30" width="600" height="12" fill="#1e293b"/>
+  <circle cx="28" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="48" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="68" cy="21" r="6" fill="#10b981"/>
+  <text x="300" y="26" fill="#94a3b8" font-size="12.5" font-family="system-ui, sans-serif" text-anchor="middle" font-weight="600">AI Investment Advisory Chatbot • Node.js &amp; Gemini API</text>
+
+  <!-- Left: Live Chat Window -->
+  <g transform="translate(24, 60)">
+    <!-- Chat Container -->
+    <rect width="340" height="276" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+    
+    <!-- Chat Header -->
+    <rect width="340" height="42" rx="12" fill="#1f2937"/>
+    <rect y="30" width="340" height="12" fill="#1f2937"/>
+    <circle cx="24" cy="21" r="10" fill="url(#purpleGrad)"/>
+    <text x="24" y="25" fill="#ffffff" font-size="9" text-anchor="middle" font-weight="bold">AI</text>
+    <text x="44" y="22" fill="#f8fafc" font-size="12" font-weight="700" font-family="sans-serif">Gemini Advisor (Node.js)</text>
+    <circle cx="180" cy="18" r="4" fill="#10b981"/>
+    <text x="190" y="22" fill="#10b981" font-size="10" font-family="sans-serif">Online</text>
+
+    <!-- Message 1: User Query -->
+    <g transform="translate(50, 56)">
+      <rect width="270" height="42" rx="10" fill="#312e81" stroke="#4338ca" stroke-width="1"/>
+      <text x="14" y="19" fill="#e0e7ff" font-size="10.5" font-family="sans-serif">Suggest an optimized portfolio allocation for</text>
+      <text x="14" y="34" fill="#e0e7ff" font-size="10.5" font-family="sans-serif">moderate risk with 3-5 year horizon.</text>
+    </g>
+
+    <!-- Message 2: AI Response -->
+    <g transform="translate(16, 110)">
+      <rect width="308" height="106" rx="10" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="14" y="20" fill="#38bdf8" font-size="11" font-weight="bold" font-family="sans-serif">🤖 AI Advisor Recommendation:</text>
+      <text x="14" y="38" fill="#cbd5e1" font-size="10" font-family="sans-serif">• 55% Equities &amp; Large-Cap Index Funds</text>
+      <text x="14" y="54" fill="#cbd5e1" font-size="10" font-family="sans-serif">• 25% Fixed Income / High-Yield Bonds</text>
+      <text x="14" y="70" fill="#cbd5e1" font-size="10" font-family="sans-serif">• 12% Gold / Commodities (Hedge)</text>
+      <text x="14" y="86" fill="#cbd5e1" font-size="10" font-family="sans-serif">• 8% Liquid Cash Reserves</text>
+      <text x="14" y="100" fill="#34d399" font-size="9.5" font-weight="600" font-family="sans-serif">Risk Score: 5.8/10 (Balanced Growth)</text>
+    </g>
+
+    <!-- Chat Input Bar -->
+    <g transform="translate(16, 230)">
+      <rect width="308" height="34" rx="8" fill="#0f172a" stroke="#334155"/>
+      <text x="14" y="21" fill="#64748b" font-size="10.5" font-family="sans-serif">Ask market query or portfolio advice...</text>
+      <rect x="270" y="5" width="28" height="24" rx="6" fill="#6366f1"/>
+      <text x="284" y="21" fill="#ffffff" font-size="12" text-anchor="middle">➔</text>
+    </g>
+  </g>
+
+  <!-- Right: Metrics & Analysis Card -->
+  <g transform="translate(382, 60)">
+    <!-- Right Container -->
+    <rect width="194" height="276" rx="12" fill="#111827" stroke="#1f2937" stroke-width="1.5"/>
+    <text x="16" y="28" fill="#f8fafc" font-size="12" font-weight="bold" font-family="sans-serif">Portfolio Analytics</text>
+    
+    <!-- Metric 1: Expected Return -->
+    <g transform="translate(16, 44)">
+      <rect width="162" height="52" rx="8" fill="#1e293b" stroke="#334155"/>
+      <text x="12" y="18" fill="#94a3b8" font-size="9" font-family="sans-serif">Projected Annual Return</text>
+      <text x="12" y="40" fill="#10b981" font-size="18" font-weight="bold" font-family="sans-serif">+14.6%</text>
+      <text x="96" y="40" fill="#6ee7b7" font-size="9" font-family="sans-serif">CAGR Est.</text>
+    </g>
+
+    <!-- Metric 2: Risk Profile Meter -->
+    <g transform="translate(16, 108)">
+      <rect width="162" height="54" rx="8" fill="#1e293b" stroke="#334155"/>
+      <text x="12" y="18" fill="#94a3b8" font-size="9" font-family="sans-serif">Assessed Risk Level</text>
+      <text x="12" y="38" fill="#f59e0b" font-size="14" font-weight="bold" font-family="sans-serif">Moderate</text>
+      <!-- Progress Bar -->
+      <rect x="12" y="44" width="138" height="4" rx="2" fill="#334155"/>
+      <rect x="12" y="44" width="82" height="4" rx="2" fill="url(#purpleGrad)"/>
+    </g>
+
+    <!-- Allocation Breakdown Stack -->
+    <g transform="translate(16, 174)">
+      <text x="0" y="10" fill="#cbd5e1" font-size="10" font-weight="bold" font-family="sans-serif">Asset Distribution</text>
+      <!-- Horizontal Multi-color Bar -->
+      <g transform="translate(0, 18)">
+        <rect x="0" width="88" height="8" rx="2" fill="#6366f1"/>
+        <rect x="90" width="40" height="8" rx="2" fill="#10b981"/>
+        <rect x="132" width="18" height="8" rx="2" fill="#f59e0b"/>
+        <rect x="152" width="10" height="8" rx="2" fill="#38bdf8"/>
+      </g>
+      <text x="0" y="42" fill="#a5b4fc" font-size="8.5" font-family="sans-serif">■ Equity 55%</text>
+      <text x="80" y="42" fill="#6ee7b7" font-size="8.5" font-family="sans-serif">■ Debt 25%</text>
+      <text x="0" y="58" fill="#fde68a" font-size="8.5" font-family="sans-serif">■ Gold 12%</text>
+      <text x="80" y="58" fill="#7dd3fc" font-size="8.5" font-family="sans-serif">■ Cash 8%</text>
+    </g>
+
+    <!-- AI Model Badge -->
+    <g transform="translate(16, 246)">
+      <rect width="162" height="20" rx="4" fill="#312e81" opacity="0.6"/>
+      <text x="81" y="14" fill="#c7d2fe" font-size="8.2" text-anchor="middle" font-weight="600" font-family="sans-serif">⚡ Node.js &amp; Google Gemini API</text>
+    </g>
+  </g>
+</svg>

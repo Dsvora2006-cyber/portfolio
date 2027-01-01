@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="agriBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="50%" stop-color="#022c22" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="greenAccent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+
+  <!-- Window Frame -->
+  <rect width="600" height="360" rx="16" fill="url(#agriBg)" stroke="#047857" stroke-width="2"/>
+  
+  <!-- Browser Header -->
+  <rect width="600" height="42" rx="16" fill="#0f172a"/>
+  <rect y="30" width="600" height="12" fill="#0f172a"/>
+  <circle cx="28" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="48" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="68" cy="21" r="6" fill="#10b981"/>
+  <rect x="140" y="11" width="320" height="20" rx="10" fill="#1e293b"/>
+  <text x="300" y="25" fill="#10b981" font-size="11" font-family="monospace" text-anchor="middle">https://e-agri-marketplace.local/portal</text>
+
+  <!-- Hero Banner inside portal -->
+  <rect x="25" y="60" width="550" height="90" rx="10" fill="#065f46" opacity="0.6"/>
+  <circle cx="70" cy="105" r="28" fill="#10b981" opacity="0.3"/>
+  <path d="M 60 115 L 70 85 L 80 115 Z" fill="#34d399"/>
+  <circle cx="70" cy="85" r="4" fill="#facc15"/>
+  <text x="115" y="95" fill="#f0fdf4" font-size="16" font-weight="bold" font-family="sans-serif">Direct Farmer-to-Consumer Agri Marketplace</text>
+  <text x="115" y="118" fill="#a7f3d0" font-size="12" font-family="sans-serif">Connecting agricultural producers directly with retailers &amp; buyers | Zero Middlemen</text>
+
+  <!-- Marketplace Items Grid -->
+  <g transform="translate(25, 165)">
+    <!-- Card 1 -->
+    <rect width="170" height="165" rx="8" fill="#1e293b" stroke="#334155"/>
+    <rect x="12" y="12" width="146" height="75" rx="6" fill="#047857" opacity="0.5"/>
+    <text x="85" y="55" fill="#a7f3d0" font-size="28" text-anchor="middle">🌾</text>
+    <text x="14" y="105" fill="#f8fafc" font-size="12" font-weight="bold" font-family="sans-serif">Organic Wheat (Sharbati)</text>
+    <text x="14" y="122" fill="#94a3b8" font-size="10" font-family="sans-serif">Vendor: Kisan FPO Jamnagar</text>
+    <text x="14" y="145" fill="#10b981" font-size="14" font-weight="bold" font-family="sans-serif">₹2,450 / Qtl</text>
+    <rect x="105" y="132" width="52" height="20" rx="4" fill="#059669"/>
+    <text x="131" y="146" fill="#ffffff" font-size="9" text-anchor="middle" font-family="sans-serif">Order</text>
+
+    <!-- Card 2 -->
+    <g transform="translate(190, 0)">
+      <rect width="170" height="165" rx="8" fill="#1e293b" stroke="#334155"/>
+      <rect x="12" y="12" width="146" height="75" rx="6" fill="#047857" opacity="0.5"/>
+      <text x="85" y="55" fill="#a7f3d0" font-size="28" text-anchor="middle">🥜</text>
+      <text x="14" y="105" fill="#f8fafc" font-size="12" font-weight="bold" font-family="sans-serif">Groundnuts (Grade A)</text>
+      <text x="14" y="122" fill="#94a3b8" font-size="10" font-family="sans-serif">Vendor: Saurashtra Agri Hub</text>
+      <text x="14" y="145" fill="#10b981" font-size="14" font-weight="bold" font-family="sans-serif">₹6,200 / Qtl</text>
+      <rect x="105" y="132" width="52" height="20" rx="4" fill="#059669"/>
+      <text x="131" y="146" fill="#ffffff" font-size="9" text-anchor="middle" font-family="sans-serif">Order</text>
+    </g>
+
+    <!-- Card 3 -->
+    <g transform="translate(380, 0)">
+      <rect width="170" height="165" rx="8" fill="#1e293b" stroke="#334155"/>
+      <rect x="12" y="12" width="146" height="75" rx="6" fill="#047857" opacity="0.5"/>
+      <text x="85" y="55" fill="#a7f3d0" font-size="28" text-anchor="middle">🌱</text>
+      <text x="14" y="105" fill="#f8fafc" font-size="12" font-weight="bold" font-family="sans-serif">Cotton Bales (BT-II)</text>
+      <text x="14" y="122" fill="#94a3b8" font-size="10" font-family="sans-serif">Vendor: Gujarat Agro Co.</text>
+      <text x="14" y="145" fill="#10b981" font-size="14" font-weight="bold" font-family="sans-serif">₹7,150 / Qtl</text>
+      <rect x="105" y="132" width="52" height="20" rx="4" fill="#059669"/>
+      <text x="131" y="146" fill="#ffffff" font-size="9" text-anchor="middle" font-family="sans-serif">Order</text>
+    </g>
+  </g>
+</svg>

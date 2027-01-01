@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vora Darshan S. | Software &amp; Web Developer Portfolio</title>
+  <meta name="description" content="Professional portfolio of Vora Darshan S. - MCA candidate, Full-Stack Web Developer proficient in Python, PHP, JavaScript, and SQL databases.">
+  <meta name="author" content="Vora Darshan S.">
+
+  <!-- Google Fonts: Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Professional Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Ambient background glow -->
+  <div class="bg-ambient-top"></div>
+
+  <!-- ==========================================================================
+       Navigation Bar (Sleek Glassmorphic Header)
+       ========================================================================== -->
+  <header class="header-nav">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-wrapper">
+        <div class="brand-monogram">DV</div>
+        <div class="brand-text">Darshan <span>Vora</span></div>
+      </a>
+
+      <nav>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="#hero" class="nav-link active">Home</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-btn" id="theme-btn" aria-label="Toggle Dark/Light Mode">
+          <span id="theme-icon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+          </span>
+        </button>
+        <a href="resume.html" target="_blank" class="btn btn-primary" style="padding: 8px 16px; font-size: 0.85rem;">
+          <span>Resume</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+        </a>
+        <button class="mobile-nav-toggle" id="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==========================================================================
+         Hero Section
+         ========================================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        
+        <!-- Left Hero Content -->
+        <div class="hero-text-col">
+          <div class="hero-status-pill">
+            <span class="status-dot"></span>
+            <span>Available for Developer Roles &amp; Opportunities</span>
+          </div>
+
+          <h1 class="hero-title">
+            Hi, I'm Vora Darshan S.
+          </h1>
+
+          <div class="hero-subtitle">
+            Software &amp; Web Developer • MCA Candidate
+          </div>
+
+          <p class="hero-description">
+            Results-driven MCA student with a strong technical foundation in web application development, database management, and modern programming paradigms. Proficient in frontend technologies, Python, PHP, and SQL databases with hands-on internship experience in building, optimizing, and maintaining web solutions.
+          </p>
+
+          <div class="hero-actions-group">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><polyline points="19 12 12 19 5 12"></polyline></svg>
+            </a>
+            <a href="resume.html" target="_blank" class="btn btn-secondary">
+              <span>Download Resume</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </a>
+          </div>
+
+          <!-- Contact Quick Info with Real SVG Icons -->
+          <div class="hero-contacts-bar">
+            <span class="hero-contact-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+              <strong>Gujarat, India</strong> (Jamnagar / Ahmedabad)
+            </span>
+            <span class="hero-contact-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <a href="tel:+917096503635">+91 70-9650-3635</a>
+            </span>
+            <span class="hero-contact-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <a href="mailto:darvora575@gmail.com">darvora575@gmail.com</a>
+            </span>
+            <span class="hero-contact-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" color="var(--primary)"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+              <a href="https://linkedin.com/in/darshanvora" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </span>
+            <span class="hero-contact-item">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" color="var(--primary)"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              <a href="https://github.com/darshanvora" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </span>
+          </div>
+        </div>
+
+        <!-- Right Hero Portrait Frame (Full Frame) -->
+        <div class="hero-portrait-card">
+          <img src="assets/images/darshan-photo.jpg" alt="Vora Darshan S. - Web Developer &amp; MCA Scholar">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Technical Skills Section (Structured Clean Grid with Real Icons)
+         ========================================================================== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        
+        <div class="section-header-center">
+          <span class="section-badge">Technical Competencies</span>
+          <h2 class="section-title">Skills &amp; Technologies</h2>
+          <p class="section-subtitle">A balanced engineering toolkit spanning modern programming languages, web development, backend architectures, and database systems.</p>
+        </div>
+
+        <div class="skills-categories-grid">
+          
+          <!-- Programming -->
+          <div class="skill-category-box">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <h3 class="skill-cat-title">Programming Languages</h3>
+            </div>
+            <div class="skill-items-list">
+              <div class="skill-tag-pill">
+                <img src="assets/images/icons/python.svg" alt="Python" class="skill-tag-icon">
+                <span>Python</span>
+                <span class="skill-level-chip">Core</span>
+              </div>
+              <div class="skill-tag-pill">
+                <img src="assets/images/icons/javascript.svg" alt="JavaScript" class="skill-tag-icon">
+                <span>JavaScript (ES6+)</span>
+                <span class="skill-level-chip">Proficient</span>
+              </div>
+              <div class="skill-tag-pill">
+                <img src="assets/images/icons/php.svg" alt="PHP" class="skill-tag-icon">
+                <span>PHP</span>
+                <span class="skill-level-chip">Backend</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Web Stack -->
+          <div class="skill-category-box">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              </div>
+              <h3 class="skill-cat-title">Web Technologies</h3>
+            </div>
+            <div class="skill-items-list">
+              <div class="skill-tag-pill">
+                <img src="assets/images/icons/html5.svg" alt="HTML5" class="skill-tag-icon">
+                <span>HTML5</span>
+              </div>
+              <div class="skill-tag-pill">
+                <img src="assets/images/icons/css3.svg" alt="CSS3" class="skill-tag-icon">
+                <span>CSS3</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                <span>Responsive Web Design</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 7 4 4 20 4 20 7"></polyline><line x1="9" y1="20" x2="15" y2="20"></line><line x1="12" y1="4" x2="12" y2="20"></line></svg>
+                <span>DOM Manipulation</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+                <span>Cross-Browser Compatibility</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- MERN Stack -->
+          <div class="skill-category-box">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+              </div>
+              <h3 class="skill-cat-title">MERN Stack</h3>
+            </div>
+            <div class="skill-items-list">
+              <div class="skill-tag-pill">
+                <img src="assets/images/icons/mongodb.svg" alt="MongoDB" class="skill-tag-icon">
+                <span>MongoDB</span>
+                <span class="skill-level-chip">Database</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"></rect><polyline points="7 9 10 12 7 15"></polyline><line x1="12" y1="15" x2="17" y2="15"></line></svg>
+                <span>Express.js</span>
+                <span class="skill-level-chip">Backend</span>
+              </div>
+              <div class="skill-tag-pill">
+                <img src="assets/images/icons/react.svg" alt="React.js" class="skill-tag-icon">
+                <span>React.js</span>
+                <span class="skill-level-chip">Frontend</span>
+              </div>
+              <div class="skill-tag-pill">
+                <img src="assets/images/icons/nodejs.svg" alt="Node.js" class="skill-tag-icon">
+                <span>Node.js</span>
+                <span class="skill-level-chip">Runtime</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l9 4.9V17L12 22l-9-4.9V7z"></path><path d="M12 22V12"></path><path d="M21 7l-9 5-9-5"></path></svg>
+                <span>Full-Stack MERN Development</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Backend & Architecture -->
+          <div class="skill-category-box">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect><rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect><line x1="6" y1="6" x2="6.01" y2="6"></line><line x1="6" y1="18" x2="6.01" y2="18"></line></svg>
+              </div>
+              <h3 class="skill-cat-title">Backend &amp; Concepts</h3>
+            </div>
+            <div class="skill-items-list">
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="12" y1="18" x2="12" y2="12"></line><line x1="9" y1="15" x2="15" y2="15"></line></svg>
+                <span>CRUD Operations</span>
+                <span class="skill-level-chip">Core</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                <span>MVC Architecture</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                <span>Session &amp; Auth Handling</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path></svg>
+                <span>RESTful Concepts</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                <span>Input Sanitization &amp; Security</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Databases -->
+          <div class="skill-category-box">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+              </div>
+              <h3 class="skill-cat-title">Databases &amp; RDBMS</h3>
+            </div>
+            <div class="skill-items-list">
+              <div class="skill-tag-pill">
+                <img src="assets/images/icons/mysql.svg" alt="MySQL" class="skill-tag-icon">
+                <span>MySQL</span>
+                <span class="skill-level-chip">Expert</span>
+              </div>
+              <div class="skill-tag-pill">
+                <img src="assets/images/icons/sql-server.svg" alt="SQL Server" class="skill-tag-icon">
+                <span>Microsoft SQL Server</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                <span>Relational Schema Modeling</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                <span>Joins, Indexing &amp; Views</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
+                <span>Database Management (DBMS)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Data Structures & Algorithms -->
+          <div class="skill-category-box">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="3" x2="6" y2="15"></line><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M18 9a9 9 0 0 1-9 9"></path></svg>
+              </div>
+              <h3 class="skill-cat-title">Data Structures &amp; Algorithms</h3>
+            </div>
+            <div class="skill-items-list">
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="5" height="8" rx="1"></rect><rect x="9.5" y="8" width="5" height="8" rx="1"></rect><rect x="16" y="8" width="5" height="8" rx="1"></rect></svg>
+                <span>Arrays &amp; Linked Lists</span>
+                <span class="skill-level-chip">Coursera</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="4" rx="1"></rect><rect x="4" y="10" width="16" height="4" rx="1"></rect><rect x="4" y="16" width="16" height="4" rx="1"></rect></svg>
+                <span>Stacks &amp; Queues</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2.5"></circle><circle cx="6" cy="18" r="2.5"></circle><circle cx="18" cy="18" r="2.5"></circle><line x1="10.7" y1="7.2" x2="7.2" y2="15.7"></line><line x1="13.3" y1="7.2" x2="16.8" y2="15.7"></line></svg>
+                <span>Trees &amp; Graphs</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                <span>Searching &amp; Sorting Algorithms</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+                <span>Time &amp; Space Complexity (Big-O)</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Core CS Foundations -->
+          <div class="skill-category-box" style="grid-column: 1 / -1;">
+            <div class="skill-cat-header">
+              <div class="skill-cat-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"></rect><rect x="9" y="9" width="6" height="6"></rect><line x1="9" y1="1" x2="9" y2="4"></line><line x1="15" y1="1" x2="15" y2="4"></line><line x1="9" y1="20" x2="9" y2="23"></line><line x1="15" y1="20" x2="15" y2="23"></line><line x1="20" y1="9" x2="23" y2="9"></line><line x1="20" y1="14" x2="23" y2="14"></line><line x1="1" y1="9" x2="4" y2="9"></line><line x1="1" y1="14" x2="4" y2="14"></line></svg>
+              </div>
+              <h3 class="skill-cat-title">Core Computer Science &amp; Engineering Practices</h3>
+            </div>
+            <div class="skill-items-list">
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                <span>Object-Oriented Programming (OOP)</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+                <span>Database Architecture</span>
+              </div>
+              <div class="skill-tag-pill">
+                <img src="assets/images/icons/git.svg" alt="Git" class="skill-tag-icon">
+                <span>Git &amp; GitHub Version Control</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                <span>Software Testing &amp; Bug Fixing</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                <span>Website Performance Optimization</span>
+              </div>
+              <div class="skill-tag-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path></svg>
+                <span>Generative AI Fundamentals</span>
+                <span class="skill-level-chip">Coursera</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Professional Experience & Education Section
+         ========================================================================== -->
+    <section class="section" id="experience">
+      <div class="container">
+        
+        <div class="section-header-center">
+          <span class="section-badge">Career &amp; Academics</span>
+          <h2 class="section-title">Experience &amp; Education</h2>
+          <p class="section-subtitle">Real-world corporate internship experience combined with recognized computer applications degree credentials.</p>
+        </div>
+
+        <div class="experience-edu-grid">
+          
+          <!-- Experience Column -->
+          <div class="timeline-panel">
+            <h3 class="panel-title">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+              <span>Work Experience</span>
+            </h3>
+
+            <div class="timeline-items-flow">
+              <div class="timeline-item-block">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role-title">Web Developer Intern</div>
+                <div class="timeline-company-name">Web World Development</div>
+                <span class="timeline-period-badge">Jamnagar, India</span>
+
+                <ul class="timeline-bullet-list">
+                  <li>Developed responsive web pages using HTML, CSS, and PHP.</li>
+                  <li>Worked on backend integration with SQL server database.</li>
+                  <li>Assisted in building and testing web-based applications.</li>
+                  <li>Fixed bugs and improved website performance.</li>
+                </ul>
+
+                <div class="timeline-tech-chips">
+                  <span class="micro-chip">HTML5</span>
+                  <span class="micro-chip">CSS3</span>
+                  <span class="micro-chip">PHP</span>
+                  <span class="micro-chip">SQL Server</span>
+                  <span class="micro-chip">Responsive Design</span>
+                  <span class="micro-chip">Performance Optimization</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education Column -->
+          <div class="timeline-panel">
+            <h3 class="panel-title">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--primary)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+              <span>Education Journey</span>
+            </h3>
+
+            <div class="timeline-items-flow">
+              
+              <!-- MCA -->
+              <div class="timeline-item-block">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role-title">Master of Computer Applications (MCA)</div>
+                <div class="timeline-company-name">LJ University, Ahmedabad</div>
+                <span class="timeline-period-badge">Currently Pursuing • Postgraduate</span>
+                <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.55;">
+                  Advancing knowledge in software engineering, advanced web application architectures, cloud systems, and database optimization.
+                </p>
+              </div>
+
+              <!-- BCA -->
+              <div class="timeline-item-block">
+                <div class="timeline-dot"></div>
+                <div class="timeline-role-title">Bachelor of Computer Applications (BCA)</div>
+                <div class="timeline-company-name">National Computer College, Jamnagar</div>
+                <span class="timeline-period-badge">2023 – 2026 • Undergraduate</span>
+                <div style="font-size: 0.92rem; font-weight: 700; color: var(--primary); margin-bottom: 6px;">
+                  Graduated with CGPA: 7.02 / 10
+                </div>
+                <p style="font-size: 0.88rem; color: var(--text-muted); line-height: 1.55;">
+                  Built strong foundations in data structures, relational database management systems, Python programming, and full-stack web projects.
+                </p>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Featured Projects Section
+         ========================================================================= -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        
+        <div class="section-header-center">
+          <span class="section-badge">Portfolio Showcase</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-subtitle">Real-world web portals and platforms demonstrating database architecture, user authentication, and full-stack development.</p>
+        </div>
+
+        <div class="projects-showcase-grid">
+          
+          <!-- Project 1: AI Investment Advisory Chatbot (MCA Sem 1) -->
+          <div class="project-showcase-card">
+            <div class="project-media-preview">
+              <img src="assets/images/ai-investment.svg" alt="AI Investment Advisory Chatbot">
+              <span class="project-badge-overlay">MCA Sem 1 Project</span>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title-h3">AI Investment Advisory Chatbot</h3>
+              <p class="project-desc-paragraph">
+                An intelligent financial advisory chatbot built on <strong>Node.js</strong> and powered by the <strong>Google Gemini API</strong> during MCA Semester 1, engineered to analyze risk profiles, deliver tailored investment advice, and answer financial market queries.
+              </p>
+
+              <ul class="project-bullets-checklist">
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Engineered responsive backend in <strong>Node.js</strong> integrated with the <strong>Google Gemini API</strong> to generate dynamic financial guidance and portfolio strategies.</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Implemented automated risk profiling, asset distribution logic, and real-time advisory responses via Gemini API.</span>
+                </li>
+              </ul>
+
+              <div class="project-tech-pills">
+                <span class="micro-chip" style="color: var(--primary); font-weight: 700;">Node.js</span>
+                <span class="micro-chip" style="color: var(--primary); font-weight: 700;">Gemini API</span>
+                <span class="micro-chip">JavaScript</span>
+                <span class="micro-chip">Express.js</span>
+                <span class="micro-chip">REST API</span>
+                <span class="micro-chip">Financial Advisory</span>
+              </div>
+
+              <div class="project-actions-row">
+                <a href="https://github.com/Dsvora2006-cyber/Ai_investment" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="flex: 1; padding: 8px 12px; font-size: 0.86rem;">
+                  <span>GitHub Repository</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: School Management System -->
+          <div class="project-showcase-card">
+            <div class="project-media-preview">
+              <img src="assets/images/school-system.svg" alt="School Management System">
+              <span class="project-badge-overlay">Semester 5 Project</span>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title-h3">School Management System</h3>
+              <p class="project-desc-paragraph">
+                A web-based institutional administration portal engineered to streamline student lifecycle management, attendance tracking, and academic performance grading.
+              </p>
+
+              <ul class="project-bullets-checklist">
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Developed web portal to manage student records, daily attendance, and academic performance.</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Designed secure database architecture and implemented core administration modules.</span>
+                </li>
+              </ul>
+
+              <div class="project-tech-pills">
+                <span class="micro-chip" style="color: var(--primary); font-weight: 700;">PHP</span>
+                <span class="micro-chip" style="color: var(--primary); font-weight: 700;">MySQL</span>
+                <span class="micro-chip">HTML5</span>
+                <span class="micro-chip">CSS3</span>
+                <span class="micro-chip">JavaScript</span>
+                <span class="micro-chip">MVC Architecture</span>
+              </div>
+
+              <div class="project-actions-row">
+                <a href="https://github.com/Dsvora2006-cyber/School-Management-System/tree/main/sms" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="flex: 1; padding: 8px 12px; font-size: 0.86rem;">
+                  <span>GitHub Repository</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3: E-Agriculture Marketplace System -->
+          <div class="project-showcase-card">
+            <div class="project-media-preview">
+              <img src="assets/images/e-agriculture.svg" alt="E-Agriculture Marketplace System">
+              <span class="project-badge-overlay">Semester 6 Project</span>
+            </div>
+            <div class="project-card-body">
+              <h3 class="project-title-h3">E-Agriculture Marketplace System</h3>
+              <p class="project-desc-paragraph">
+                An online agritech platform connecting farmers directly with customers and vendors for agricultural trading, eliminating middlemen and streamlining supply chains.
+              </p>
+
+              <ul class="project-bullets-checklist">
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Built online platform connecting farmers directly with customers and wholesale vendors.</span>
+                </li>
+                <li>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  <span>Implemented product listings, order processing, and user authentication modules.</span>
+                </li>
+              </ul>
+
+              <div class="project-tech-pills">
+                <span class="micro-chip" style="color: var(--primary); font-weight: 700;">PHP / Python</span>
+                <span class="micro-chip" style="color: var(--primary); font-weight: 700;">MySQL</span>
+                <span class="micro-chip">CRUD Operations</span>
+                <span class="micro-chip">JavaScript</span>
+                <span class="micro-chip">Order Engine</span>
+              </div>
+
+              <div class="project-actions-row">
+                <a href="https://github.com/Dsvora2006-cyber/Ai-provide-E-Agriculture-Marketplace-System" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="flex: 1; padding: 8px 12px; font-size: 0.86rem;">
+                  <span>GitHub Repository</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Certifications Section (with Real Vector Badges)
+         ========================================================================== -->
+    <section class="section" id="certifications">
+      <div class="container">
+        
+        <div class="section-header-center">
+          <span class="section-badge">Verified Credentials</span>
+          <h2 class="section-title">Certifications &amp; Courses</h2>
+          <p class="section-subtitle">Professional credentials completed on Coursera validating modern AI, database science, and algorithmic problem solving.</p>
+        </div>
+
+        <div class="certifications-cards-grid">
+          
+          <div class="cert-showcase-card">
+            <div class="cert-lead-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path></svg>
+            </div>
+            <div class="cert-info-col">
+              <h3>Generative AI Fundamentals</h3>
+              <span class="cert-issuer-tag">
+                <img src="assets/images/icons/coursera.svg" alt="Coursera" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 4px;">
+                Coursera Verified Certificate
+              </span>
+              <p class="cert-desc-text">
+                Mastered foundational LLM architectures, prompt engineering, generative models, and ethical AI applications in software development.
+              </p>
+            </div>
+          </div>
+
+          <div class="cert-showcase-card">
+            <div class="cert-lead-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+            </div>
+            <div class="cert-info-col">
+              <h3>Databases and SQL for Data Science with Python</h3>
+              <span class="cert-issuer-tag">
+                <img src="assets/images/icons/coursera.svg" alt="Coursera" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 4px;">
+                Coursera Verified Certificate
+              </span>
+              <p class="cert-desc-text">
+                Advanced SQL relational queries, joins, subqueries, relational database design, and database access using Python (DB-API).
+              </p>
+            </div>
+          </div>
+
+          <div class="cert-showcase-card">
+            <div class="cert-lead-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="6" y1="3" x2="6" y2="15"></line><circle cx="18" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><path d="M18 9a9 9 0 0 1-9 9"></path></svg>
+            </div>
+            <div class="cert-info-col">
+              <h3>Data Structure with Python</h3>
+              <span class="cert-issuer-tag">
+                <img src="assets/images/icons/coursera.svg" alt="Coursera" style="width: 14px; height: 14px; vertical-align: middle; margin-right: 4px;">
+                Coursera Verified Certificate
+              </span>
+              <p class="cert-desc-text">
+                Linear and hierarchical data structures (linked lists, trees, graphs, queues, stacks) and asymptotic runtime complexity analysis (Big-O).
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         Contact Section (with Real Vector Icons)
+         ========================================================================== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        
+        <div class="section-header-center">
+          <span class="section-badge">Get In Touch</span>
+          <h2 class="section-title">Let's Connect &amp; Collaborate</h2>
+          <p class="section-subtitle">Interested in discussing employment opportunities, web engineering projects, or technical collaboration? Feel free to reach out.</p>
+        </div>
+
+        <div class="contact-grid-layout">
+          
+          <!-- Direct Channels with Real SVG Icons -->
+          <div class="contact-info-panel">
+            
+            <div class="contact-channel-card">
+              <div class="contact-channel-left">
+                <div class="channel-icon-circle">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div>
+                  <div class="channel-label-text">Email Address</div>
+                  <div class="channel-value-text">darvora575@gmail.com</div>
+                </div>
+              </div>
+              <button onclick="copyToClipboard('darvora575@gmail.com', 'Email')" class="btn-copy-chip">Copy</button>
+            </div>
+
+            <div class="contact-channel-card">
+              <div class="contact-channel-left">
+                <div class="channel-icon-circle">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div>
+                  <div class="channel-label-text">Phone / Mobile</div>
+                  <div class="channel-value-text">+91 70-9650-3635</div>
+                </div>
+              </div>
+              <button onclick="copyToClipboard('+917096503635', 'Phone number')" class="btn-copy-chip">Copy</button>
+            </div>
+
+            <div class="contact-channel-card">
+              <div class="contact-channel-left">
+                <div class="channel-icon-circle">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </div>
+                <div>
+                  <div class="channel-label-text">LinkedIn Profile</div>
+                  <div class="channel-value-text">linkedin.com/in/darshanvora</div>
+                </div>
+              </div>
+              <a href="https://linkedin.com/in/darshanvora" target="_blank" rel="noopener noreferrer" class="btn-copy-chip" style="text-decoration:none;">Visit</a>
+            </div>
+
+            <div class="contact-channel-card">
+              <div class="contact-channel-left">
+                <div class="channel-icon-circle">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                </div>
+                <div>
+                  <div class="channel-label-text">GitHub Profile</div>
+                  <div class="channel-value-text">github.com/darshanvora</div>
+                </div>
+              </div>
+              <a href="https://github.com/darshanvora" target="_blank" rel="noopener noreferrer" class="btn-copy-chip" style="text-decoration:none;">Visit</a>
+            </div>
+
+          </div>
+
+          <!-- Contact Form with Real Send Icon -->
+          <div class="contact-form-panel">
+            <h3 style="font-size: 1.25rem; font-weight: 800; margin-bottom: 16px;">Send a Message</h3>
+            
+            <form id="contact-form" action="https://formspree.io/f/xyejvoaq" method="POST">
+              <!-- Formspree Email Delivery Configuration -->
+              <input type="hidden" name="_subject" value="New Client Message from Portfolio">
+
+              <div class="form-group-block">
+                <label for="contact-name" class="form-label-title">Your Name *</label>
+                <input type="text" id="contact-name" name="name" class="form-control-input" placeholder="e.g. Rahul Sharma" required>
+              </div>
+
+              <div class="form-group-block">
+                <label for="contact-email" class="form-label-title">Your Email *</label>
+                <input type="email" id="contact-email" name="email" class="form-control-input" placeholder="e.g. rahul@example.com" required>
+              </div>
+
+              <div class="form-group-block">
+                <label for="contact-message" class="form-label-title">Message *</label>
+                <textarea id="contact-message" name="message" class="form-control-input" placeholder="Hi Darshan, I'd like to connect regarding an opportunity..." required></textarea>
+              </div>
+
+              <!-- Live Submission Confirmation & Preview Box -->
+              <div id="form-status" style="display: none; padding: 14px 16px; border-radius: var(--radius-sm); margin-bottom: 16px; font-size: 0.88rem; line-height: 1.5;"></div>
+
+              <button type="submit" id="contact-submit-btn" class="btn btn-primary" style="width: 100%;">
+                <span>Send Message</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
+              </button>
+            </form>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================================================
+       Footer
+       ========================================================================== -->
+  <footer class="footer-wrapper">
+    <div class="container footer-inner-content">
+      <div>
+        <strong>Vora Darshan S.</strong> • Software &amp; Web Developer
+      </div>
+      <div class="footer-nav-links">
+        <a href="#hero">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+        <a href="resume.html" target="_blank">Print Resume</a>
+      </div>
+      <div>
+        &copy; 2026 Vora Darshan S. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Alert -->
+  <div id="toast-alert" class="toast-alert"></div>
+
+  <!-- Interactive JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="schoolBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="blueAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#6366f1" />
+    </linearGradient>
+    <linearGradient id="cardGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="600" height="360" rx="16" fill="url(#schoolBg)" stroke="#334155" stroke-width="2"/>
+
+  <!-- Window Header -->
+  <rect width="600" height="42" rx="16" fill="#1e293b"/>
+  <rect y="30" width="600" height="12" fill="#1e293b"/>
+  <circle cx="28" cy="21" r="6" fill="#ef4444"/>
+  <circle cx="48" cy="21" r="6" fill="#f59e0b"/>
+  <circle cx="68" cy="21" r="6" fill="#10b981"/>
+  <text x="300" y="26" fill="#94a3b8" font-size="13" font-family="system-ui, sans-serif" text-anchor="middle" font-weight="600">School Management Portal &amp; Records System</text>
+
+  <!-- Sidebar -->
+  <rect x="20" y="60" width="130" height="280" rx="8" fill="#1e293b" opacity="0.6"/>
+  <rect x="35" y="80" width="80" height="12" rx="4" fill="url(#blueAccent)"/>
+  <rect x="35" y="110" width="100" height="8" rx="4" fill="#475569"/>
+  <rect x="35" y="130" width="90" height="8" rx="4" fill="#334155"/>
+  <rect x="35" y="150" width="85" height="8" rx="4" fill="#334155"/>
+  <rect x="35" y="170" width="95" height="8" rx="4" fill="#334155"/>
+  <rect x="35" y="190" width="70" height="8" rx="4" fill="#334155"/>
+
+  <!-- Main Content Area: Metric Cards -->
+  <rect x="170" y="60" width="125" height="75" rx="8" fill="url(#cardGrad)" stroke="#334155"/>
+  <text x="185" y="85" fill="#94a3b8" font-size="11" font-family="sans-serif">Total Students</text>
+  <text x="185" y="115" fill="#38bdf8" font-size="20" font-weight="bold" font-family="sans-serif">1,248</text>
+
+  <rect x="310" y="60" width="125" height="75" rx="8" fill="url(#cardGrad)" stroke="#334155"/>
+  <text x="325" y="85" fill="#94a3b8" font-size="11" font-family="sans-serif">Daily Attendance</text>
+  <text x="325" y="115" fill="#10b981" font-size="20" font-weight="bold" font-family="sans-serif">96.4%</text>
+
+  <rect x="450" y="60" width="130" height="75" rx="8" fill="url(#cardGrad)" stroke="#334155"/>
+  <text x="465" y="85" fill="#94a3b8" font-size="11" font-family="sans-serif">Exams &amp; Reports</text>
+  <text x="465" y="115" fill="#a855f7" font-size="20" font-weight="bold" font-family="sans-serif">Active</text>
+
+  <!-- Table / Chart representation -->
+  <rect x="170" y="150" width="410" height="190" rx="10" fill="#111827" stroke="#334155"/>
+  <text x="190" y="178" fill="#e2e8f0" font-size="13" font-weight="bold" font-family="sans-serif">Academic Performance &amp; Grade Tracker</text>
+  
+  <!-- Row headers -->
+  <rect x="190" y="195" width="370" height="24" rx="4" fill="#1e293b"/>
+  <text x="200" y="211" fill="#94a3b8" font-size="10" font-family="sans-serif">ID</text>
+  <text x="240" y="211" fill="#94a3b8" font-size="10" font-family="sans-serif">STUDENT NAME</text>
+  <text x="370" y="211" fill="#94a3b8" font-size="10" font-family="sans-serif">CLASS</text>
+  <text x="440" y="211" fill="#94a3b8" font-size="10" font-family="sans-serif">SCORE</text>
+  <text x="510" y="211" fill="#94a3b8" font-size="10" font-family="sans-serif">STATUS</text>
+
+  <!-- Sample rows -->
+  <line x1="190" y1="245" x2="560" y2="245" stroke="#1f2937" stroke-width="1"/>
+  <text x="200" y="238" fill="#64748b" font-size="11" font-family="sans-serif">#101</text>
+  <text x="240" y="238" fill="#f1f5f9" font-size="11" font-family="sans-serif">Aarav Sharma</text>
+  <text x="370" y="238" fill="#cbd5e1" font-size="11" font-family="sans-serif">Grade 10-A</text>
+  <text x="440" y="238" fill="#10b981" font-size="11" font-family="sans-serif">94%</text>
+  <rect x="508" y="226" width="46" height="16" rx="8" fill="#10b981" opacity="0.2"/>
+  <text x="517" y="238" fill="#34d399" font-size="10" font-family="sans-serif">Passed</text>
+
+  <line x1="190" y1="275" x2="560" y2="275" stroke="#1f2937" stroke-width="1"/>
+  <text x="200" y="268" fill="#64748b" font-size="11" font-family="sans-serif">#102</text>
+  <text x="240" y="268" fill="#f1f5f9" font-size="11" font-family="sans-serif">Priya Patel</text>
+  <text x="370" y="268" fill="#cbd5e1" font-size="11" font-family="sans-serif">Grade 12-B</text>
+  <text x="440" y="268" fill="#38bdf8" font-size="11" font-family="sans-serif">89%</text>
+  <rect x="508" y="256" width="46" height="16" rx="8" fill="#10b981" opacity="0.2"/>
+  <text x="517" y="268" fill="#34d399" font-size="10" font-family="sans-serif">Passed</text>
+
+  <line x1="190" y1="305" x2="560" y2="305" stroke="#1f2937" stroke-width="1"/>
+  <text x="200" y="298" fill="#64748b" font-size="11" font-family="sans-serif">#103</text>
+  <text x="240" y="298" fill="#f1f5f9" font-size="11" font-family="sans-serif">Rohan Mehta</text>
+  <text x="370" y="298" fill="#cbd5e1" font-size="11" font-family="sans-serif">Grade 11-A</text>
+  <text x="440" y="298" fill="#f59e0b" font-size="11" font-family="sans-serif">91%</text>
+  <rect x="508" y="286" width="46" height="16" rx="8" fill="#10b981" opacity="0.2"/>
+  <text x="517" y="298" fill="#34d399" font-size="10" font-family="sans-serif">Passed</text>
+</svg>
